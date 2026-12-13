@@ -1,0 +1,20 @@
+{
+
+    "Username":"admin",
+    "Password":"admin123",
+    "Browser":"chrome",
+    "Exp":"10",
+    "isActive":true,
+    "Address":null,
+    "broswer":[
+        "Chrome",
+        "Firefox",
+        "Edge"
+    ],
+    "User":{
+        "Username":"admin2",
+        "Password":"Admin1234"
+    }
+
+
+}

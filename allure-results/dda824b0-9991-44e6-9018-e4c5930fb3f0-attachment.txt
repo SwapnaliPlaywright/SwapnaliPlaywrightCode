@@ -1,0 +1,3 @@
+Actual URL:https://testautomationpractice.blogspot.com/
+Expected URL:https://testautomationpractice.blogspot.com/
+URL Verified sucessfully

@@ -1,0 +1,67 @@
+Authetication Verified
+Reading cookies: [
+  {
+    name: 'optimizelySegments',
+    value: '%7B%7D',
+    domain: '.the-internet.herokuapp.com',
+    path: '/',
+    expires: 1831291641.610282,
+    httpOnly: false,
+    secure: false,
+    sameSite: 'Lax'
+  },
+  {
+    name: 'optimizelyEndUserId',
+    value: 'oeu1796731641613r0.643348744168836',
+    domain: '.the-internet.herokuapp.com',
+    path: '/',
+    expires: 1831291641.615412,
+    httpOnly: false,
+    secure: false,
+    sameSite: 'Lax'
+  },
+  {
+    name: 'optimizelyBuckets',
+    value: '%7B%7D',
+    domain: '.the-internet.herokuapp.com',
+    path: '/',
+    expires: 1831291641.618092,
+    httpOnly: false,
+    secure: false,
+    sameSite: 'Lax'
+  },
+  {
+    name: 'rack.session',
+    value: 'AoFs%2F4gwGv%2Bhp9CREuyT0ixlKHKDe4CNU4jqkCX04auLVEQQsFnHV1PB%2F0vWPkbx3lfz1pi0ua%2BPkWF8y2jUmRNw8Uzqad81PBA3gKZVJzyn0ajUpUTBihaBOYTsMsivfKo3guQTvFcZ%2FaWvPzxkx7b68u0NQEyGHNrCIQBThc4malivTf4rBGvpqqMcb9dm0FJLvrWoikD5NJjCeXNSgGOIqrMbE9HeFBeCMO25HPPc6mV1WNWJKBtswU6Q5sr%2FIFVdVaPEAuf5mzXz44Xh70b5ehB6H9pz%2FuPVAa8XKAOS8QC%2BtisWOFHf11oR18Ja%2BQC207zwlJVd7t66q3U6JYKA%2FNn3ZGvFAsDpZNV%2BC%2B7NGoZH55fIwOsqEkLxMrgNJL4RKe72yRbvsupC4mFwi3SzmhC4tQVGyemzozI%3D',
+    domain: 'the-internet.herokuapp.com',
+    path: '/',
+    expires: -1,
+    httpOnly: true,
+    secure: false,
+    sameSite: 'Lax'
+  },
+  {
+    name: 'optimizelyPendingLogEvents',
+    value: '%5B%22n%3Dhttps%253A%252F%252Fthe-internet.herokuapp.com%252Fsecure%26u%3Doeu1796731641613r0.643348744168836%26wxhr%3Dtrue%26t%3D1796731659159%26f%3D298349752%2C318188263%22%2C%22n%3Dengagement%26g%3D298283957%26u%3Doeu1796731641613r0.643348744168836%26wxhr%3Dtrue%26t%3D1796731658581%26f%3D298349752%2C318188263%22%5D',
+    domain: '.the-internet.herokuapp.com',
+    path: '/',
+    expires: 1796731674,
+    httpOnly: false,
+    secure: false,
+    sameSite: 'Lax'
+  },
+  {
+    name: 'theme',
+    value: 'dark',
+    domain: 'the-internet.herokuapp.com',
+    path: '/',
+    expires: -1,
+    httpOnly: false,
+    secure: true,
+    sameSite: 'Lax'
+  }
+]
+Cookie name: theme
+cookie value: dark
+========Cookie cleared====
+Reading cookies: []
