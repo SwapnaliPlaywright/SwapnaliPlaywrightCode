@@ -40,6 +40,7 @@ test("open Application",async ({page})=>{
     await checkboxlist1.nth(i).click();
     await page.waitForTimeout(5000);
 
-   }
 
+   }
+console.log("Test completed successfully");
 });
