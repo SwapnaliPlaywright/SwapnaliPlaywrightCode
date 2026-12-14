@@ -14,4 +14,5 @@ test('Browser Event Example',async({page})=>{
 
     await expect(popup).toHaveURL('https://example.com');
     console.log("Popup Opened")
+    console.log("Test completed successfully");
 })
