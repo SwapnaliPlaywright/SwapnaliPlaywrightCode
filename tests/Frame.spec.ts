@@ -13,5 +13,6 @@ test("Open Application", async({page})=>{
     const frameBox=page.frameLocator('#mce_0_ifr');//Switching to the frame
     await frameBox.locator('#tinymce').fill('welcome to playwright');
     await page.waitForTimeout(5000);
+    console.log("Test completed successfully");
 
 });
