@@ -36,4 +36,6 @@ await page.waitForTimeout(5000);
     await page.waitForTimeout(5000);
     await page.locator('#confirmBtn').click();
     await page.waitForTimeout(5000);
+
+    console.log("Test completed successfully");
 });
